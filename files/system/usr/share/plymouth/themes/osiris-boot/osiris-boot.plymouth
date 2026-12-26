@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=OSIRIS Boot
+Description=OSIRIS macOS/Arch-style boot screen
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/osiris-boot
+ScriptFile=/usr/share/plymouth/themes/osiris-boot/osiris-boot.script

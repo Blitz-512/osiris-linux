@@ -4,6 +4,11 @@ cursor-theme='OSIRIS-Cursors'
 font-name='Plus Jakarta Sans 11'
 document-font-name='Plus Jakarta Sans 11'
 color-scheme='prefer-dark'
+gtk-theme='Adwaita-dark'
 
 [org/gnome/desktop/wm/preferences]
 button-layout='close,minimize,maximize:'
+
+# OSIRIS launcher/App drawer asset: /usr/share/pixmaps/Deck.png
+# Top bar assets: /usr/share/pixmaps/topbar-darkmode.png and
+# /usr/share/pixmaps/topbar-lightmode.png

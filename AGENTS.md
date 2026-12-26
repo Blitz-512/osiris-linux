@@ -29,6 +29,10 @@
 - PlusJakartaSans fonts are installed from `files/system/usr/share/fonts/`.
 - The icon theme is `kora`, located at `files/system/usr/share/icons/kora`.
 - The cursor theme is `OSIRIS-Cursors`, located at `files/system/usr/share/icons/OSIRIS-Cursors`.
+- OSIRIS logo mappings:
+  - `Deck.png` is the App drawer / launcher icon and is referenced by desktop/extension configuration as `/usr/share/pixmaps/Deck.png`.
+  - `topbar-darkmode.png` is the top bar logo for `color-scheme='prefer-dark'`.
+  - `topbar-lightmode.png` is the top bar logo for light mode.
 - Do **not** rename files or directories inside `kora`, `OSIRIS-Cursors`, or `fonts`.
 - Preserve upstream asset filenames and internal references; configuration changes may reference these assets by their existing names, but must not require renaming or restructuring them.
 - If asset cache or metadata updates are required, use the theme's existing tooling/patterns and avoid rewriting or deleting the supplied theme set.

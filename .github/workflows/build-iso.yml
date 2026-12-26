@@ -25,6 +25,7 @@ jobs:
             --pull=newer \
             --security-opt label=type:unconfined_t \
             -v "${{ github.workspace }}/output:/output:Z" \
+            -v /var/lib/containers/storage:/var/lib/containers/storage \
             quay.io/centos-bootc/bootc-image-builder:latest \
             --type iso \
             ghcr.io/blitz-512/osiris-linux:latest

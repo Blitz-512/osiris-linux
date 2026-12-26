@@ -1,0 +1,9 @@
+[org/gnome/desktop/interface]
+icon-theme='kora'
+cursor-theme='OSIRIS-Cursors'
+font-name='Plus Jakarta Sans 11'
+document-font-name='Plus Jakarta Sans 11'
+color-scheme='prefer-dark'
+
+[org/gnome/desktop/wm/preferences]
+button-layout='close,minimize,maximize:'

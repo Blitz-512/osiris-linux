@@ -15,16 +15,16 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Log in to GHCR
-        run: echo "${{ secrets.GITHUB_TOKEN }}" | podman login ghcr.io -u "${{ github.actor }}" --password-stdin
+        run: echo "${{ secrets.GITHUB_TOKEN }}" | sudo podman login ghcr.io -u "${{ github.actor }}" --password-stdin
 
       - name: Build OSIRIS ISO
         run: |
           mkdir -p output
-          podman pull ghcr.io/blitz-512/osiris-linux:latest
-          podman run --rm --privileged \
+          sudo podman pull ghcr.io/blitz-512/osiris-linux:latest
+          sudo podman run --rm --privileged \
             --pull=newer \
             --security-opt label=type:unconfined_t \
-            -v ./output:/output \
+            -v "${{ github.workspace }}/output:/output:Z" \
             quay.io/centos-bootc/bootc-image-builder:latest \
             --type iso \
             ghcr.io/blitz-512/osiris-linux:latest

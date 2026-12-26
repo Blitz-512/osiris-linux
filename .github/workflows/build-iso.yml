@@ -28,6 +28,7 @@ jobs:
             -v /var/lib/containers/storage:/var/lib/containers/storage \
             quay.io/centos-bootc/bootc-image-builder:latest \
             --type iso \
+            --rootfs ext4 \
             ghcr.io/blitz-512/osiris-linux:latest
 
       - name: Upload ISO artifact
